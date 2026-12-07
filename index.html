@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jejak Sunda Kecil</title>
+    <meta
+      name="description"
+      content="Jelajahi tempat bersejarah Singaraja dan pahami peran kota ini dalam sejarah Sunda Kecil melalui media belajar interaktif untuk mahasiswa."
+    />
+    <meta property="og:title" content="Jejak Sunda Kecil" />
+    <meta
+      property="og:description"
+      content="Jelajahi tempat bersejarah Singaraja dan pahami peran kota ini dalam sejarah Sunda Kecil melalui media belajar interaktif untuk mahasiswa."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="img/kompas.svg" />
+    <link rel="preload" as="image" href="img/kompas.svg" />
+    <link rel="preload" as="image" href="img/singaraja-hero.webp" fetchpriority="high" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="js/data.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Lewati ke isi</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#beranda" aria-label="Jejak Sunda Kecil — beranda">
+          <img width="39" height="39" src="img/kompas.svg" alt="" />
+          <span>
+            Jejak Sunda Kecil
+            <small>ARSIP DIGITAL SINGARAJA</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navigasi utama">
+          <a href="#beranda" aria-current="location">Beranda</a>
+          <a href="#jelajahi">Jelajahi</a>
+          <a href="#linimasa">Linimasa</a>
+          <a href="#kuis">Kuis</a>
+        </nav>
+
+        <a href="#flipbook" class="button button-outline header-book">
+          <svg
+            aria-hidden="true"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M12 7v14M3 18V5a2 2 0 0 1 2-2h3a4 4 0 0 1 4 4 4 4 0 0 1 4-4h3a2 2 0 0 1 2 2v13h-5a4 4 0 0 0-4 3 4 4 0 0 0-4-3z"
+            ></path>
+          </svg>
+          Buka Flipbook
+        </a>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section id="beranda" class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="img/singaraja-hero.webp"
+          alt="Tugu Singa Ambara Raja di pusat Kota Singaraja"
+          fetchpriority="high"
+        />
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <div class="eyebrow hero-eyebrow">
+              <span></span>
+              MEDIA BELAJAR SEJARAH LOKAL
+            </div>
+            <h1 id="hero-title">Singaraja<br /><em>dalam Cerita.</em></h1>
+            <p>
+              Dari tugu di pusat kota hingga pelabuhan tua, kenali tempat bersejarah yang
+              menyimpan jejak Sunda Kecil di Bali Utara.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#jelajahi">
+                Mulai Jelajahi
+                <svg
+                  aria-hidden="true"
+                  width="17"
+                  height="17"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h15"></path>
+                  <path d="m13 6 6 6-6 6"></path>
+                </svg>
+              </a>
+              <a class="button button-ghost" href="#flipbook">
+                <svg
+                  aria-hidden="true"
+                  width="17"
+                  height="17"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M12 7v14M3 18V5a2 2 0 0 1 2-2h3a4 4 0 0 1 4 4 4 4 0 0 1 4-4h3a2 2 0 0 1 2 2v13h-5a4 4 0 0 0-4 3 4 4 0 0 0-4-3z"
+                  ></path>
+                </svg>
+                Lihat Flipbook
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-caption">
+            <svg
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="2.5"></circle>
+            </svg>
+            <span>
+              Tugu Singa Ambara Raja
+              <small>SINGARAJA, BALI UTARA</small>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <div class="archive-bar">
+        <div class="wrap archive-inner">
+          <div>
+            <svg
+              aria-hidden="true"
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16M15 5v16"></path>
+            </svg>
+            <span>
+              <strong>7 tempat bersejarah</strong>
+              <span class="archive-detail">di Singaraja</span>
+            </span>
+          </div>
+          <div>
+            <svg
+              aria-hidden="true"
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7v5l3 2"></path>
+            </svg>
+            <span>
+              <strong>Linimasa Sunda Kecil</strong>
+              <span class="archive-detail">untuk memahami konteks</span>
+            </span>
+          </div>
+          <div>
+            <svg
+              aria-hidden="true"
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"></path>
+            </svg>
+            <span>
+              <strong>5 soal kuis</strong>
+              <span class="archive-detail">untuk cek pemahaman</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <section id="jelajahi" class="section wrap" aria-labelledby="explore-title">
+        <div class="section-kicker eyebrow">
+          <span></span>
+          01 / JELAJAH WARISAN
+        </div>
+        <div class="section-heading">
+          <div>
+            <h2 id="explore-title">Tempat Bersejarah</h2>
+            <p>Buka kartu untuk mengenal cerita, lokasi, dan hal yang bisa kamu amati.</p>
+          </div>
+          <label class="search-box">
+            <svg
+              aria-hidden="true"
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="10.8" cy="10.8" r="6.8"></circle>
+              <path d="m16 16 4.5 4.5"></path>
+            </svg>
+            <input
+              id="place-search"
+              type="search"
+              placeholder="Cari tempat bersejarah..."
+              aria-label="Cari tempat bersejarah"
+              value=""
+            />
+          </label>
+        </div>
+
+        <div class="filter-row">
+          <div id="place-filters" class="filters" aria-label="Kategori tempat" role="group"></div>
+          <p id="result-count" class="result-count" role="status">7 dari 7 tempat</p>
+        </div>
+
+        <div id="place-grid-container"></div>
+        <dialog id="place-dialog" class="place-dialog" aria-labelledby="place-dialog-title"></dialog>
+      </section>
+
+      <section id="linimasa" class="timeline-section" aria-labelledby="timeline-title">
+        <div class="wrap timeline-layout">
+          <div class="timeline-intro">
+            <div class="section-kicker eyebrow">
+              <span></span>
+              02 / LINIMASA
+            </div>
+            <h2 id="timeline-title">Mengenal Sunda Kecil</h2>
+            <p>
+              Sunda Kecil adalah sebutan historis bagi gugusan pulau dari Bali ke arah timur,
+              termasuk Lombok, Sumbawa, Flores, Sumba, dan Timor. Singaraja pernah menjadi ibu
+              kota provinsi dengan nama tersebut.
+            </p>
+            <p>Pilih periode untuk melihat bagaimana peran kota dan situs-situsnya berubah.</p>
+          </div>
+
+          <div class="timeline-browser">
+            <div
+              id="era-options"
+              class="era-options"
+              role="group"
+              aria-label="Pilih periode linimasa"
+            ></div>
+            <div id="timeline-story" class="timeline-story" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="kuis" class="section wrap quiz-section" aria-labelledby="quiz-title">
+        <div class="quiz-shell">
+          <div class="quiz-intro">
+            <div class="section-kicker eyebrow">
+              <span></span>
+              03 / CEK PEMAHAMAN
+            </div>
+            <h2 id="quiz-title">Seberapa kenal kamu dengan Singaraja?</h2>
+            <p>
+              Coba 5 soal singkat untuk melihat apa yang sudah kamu pahami. Setiap jawaban
+              dilengkapi penjelasan.
+            </p>
+            <svg
+              aria-hidden="true"
+              width="135"
+              height="135"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path>
+            </svg>
+          </div>
+
+          <div id="quiz-panel" class="quiz-panel"></div>
+        </div>
+      </section>
+
+      <section id="flipbook" class="flipbook-section" aria-labelledby="flipbook-title">
+        <div class="wrap">
+          <div class="flipbook-banner">
+            <img
+              width="127"
+              height="180"
+              src="img/sampul-flipbook.webp"
+              alt="Sampul flipbook Singaraja dalam Cerita"
+              loading="lazy"
+            />
+            <div>
+              <div class="section-kicker eyebrow">
+                <span></span>
+                04 / SUMBER UTAMA
+              </div>
+              <h2 id="flipbook-title">Baca flipbook aslinya.</h2>
+              <p>
+                Web ini mengembangkan materi dari
+                <em>Singaraja dalam Cerita: Jejak Sunda Kecil</em>. Buka edisi 16 halaman untuk
+                membaca materi dan melihat ilustrasi aslinya.
+              </p>
+            </div>
+            <div class="flipbook-actions">
+              <button
+                id="flipbook-toggle"
+                type="button"
+                class="button button-primary"
+                aria-expanded="false"
+                aria-controls="flipbook-reader"
+              >
+                <svg
+                  aria-hidden="true"
+                  width="17"
+                  height="17"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M12 7v14M3 18V5a2 2 0 0 1 2-2h3a4 4 0 0 1 4 4 4 4 0 0 1 4-4h3a2 2 0 0 1 2 2v13h-5a4 4 0 0 0-4 3 4 4 0 0 0-4-3z"
+                  ></path>
+                </svg>
+                Baca di sini
+              </button>
+              <a
+                class="text-link"
+                href="https://heyzine.com/flip-book/e16775daa5.html"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Buka di Heyzine
+                <svg
+                  aria-hidden="true"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div id="flipbook-reader" hidden></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-main">
+          <div>
+            <a class="brand" href="#beranda" aria-label="Jejak Sunda Kecil — beranda">
+              <img width="39" height="39" src="img/kompas.svg" alt="" />
+              <span>
+                Jejak Sunda Kecil
+                <small>ARSIP DIGITAL SINGARAJA</small>
+              </span>
+            </a>
+            <p>Media belajar sejarah lokal untuk mahasiswa.</p>
+          </div>
+          <a class="text-link" href="#beranda">
+            Kembali ke atas
+            <svg
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 17 17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </div>
+
+        <details class="credits">
+          <summary>Sumber materi dan kredit foto</summary>
+          <p>
+            Materi diadaptasi dari
+            <a
+              href="https://heyzine.com/flip-book/e16775daa5.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              >flipbook Jejak Sunda Kecil</a
+            >. Foto tugu:
+            <a
+              href="https://damkar.bulelengkab.go.id/informasi/detail/artikel/84_asal-usul-tugu-singa-ambara-rasa-buleleng"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Dinas Pemadam Kebakaran Kabupaten Buleleng</a
+            >, dengan penyesuaian warna untuk spanduk. Foto gereja:
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Gereja_Katolik_Paroki_Santo_Paulus,_Singaraja,_Bali.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Pangeran Kurchilds</a
+            >
+            (<a
+              href="https://creativecommons.org/publicdomain/zero/1.0/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >CC0</a
+            >). Foto lainnya dan sampul diambil dari flipbook yang sama. Foto diperkecil atau
+            dipotong untuk tampilan web.
+          </p>
+        </details>
+      </div>
+    </footer>
+  </body>
+</html>
